@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — MyNotify+</title>
+<meta name="description" content="Privacy Policy for MyNotify+, an app by bottega01.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.bottega01.com/mynotifyplus-legal/privacy-policy.html">
+<link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
+<style>
+  /* --------------------------------------------------------------
+     VARIABILI DELL'APP — generate da themes.json con build.py.
+     Non modificare qui: cambia themes.json e rigenera.
+     -------------------------------------------------------------- */
+  :root{
+    --accent:#4B4BC4;
+    --ink:#171715;
+    --paper:#F2EEE4;
+    --muted:#716B62;
+    --line:rgba(23,23,21,.18);
+    --tint:rgba(23,23,21,.045);
+    --link-line:rgba(75,75,196,.35);
+    color-scheme:light dark;
+  }
+  /* Tema scuro: le stesse variabili, con i colori scuri dell'app. */
+  @media (prefers-color-scheme: dark){
+    :root{
+      --accent:#9C9CF2;
+      --ink:#ECECF7;
+      --paper:#121222;
+      --muted:#A9A9C2;
+      --line:rgba(236,236,247,.2);
+      --tint:rgba(236,236,247,.06);
+      --link-line:rgba(156,156,242,.45);
+    }
+  }
+
+  /* Caratteri serviti dal sito: stesso dominio, un file per tutte le app. */
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:500;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-500-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;
+    src:url("/fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2")}
+  @font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;
+    src:url("/fonts/ibm-plex-mono-latin-400-normal.woff2") format("woff2")}
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  /* Testo che segue le dimensioni scelte in iOS (anche nel browser dell'app):
+     la radice prende il corpo di sistema, tutto il resto è in rem. */
+  html{font-size:17px;-webkit-text-size-adjust:100%}
+  @supports (font:-apple-system-body){html{font:-apple-system-body}}
+  body{background:var(--paper);color:var(--ink);
+    font-family:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+    font-size:1rem;line-height:1.65;-webkit-font-smoothing:antialiased;
+    overflow-wrap:break-word}
+  .wrap{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,72px) clamp(20px,5vw,32px) 96px}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;
+    padding-bottom:22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .brand{font-weight:600;font-size:.88rem;letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+  .brand sup{color:var(--accent);font-size:.62em;font-weight:500;vertical-align:super}
+  .doc{font-family:"IBM Plex Mono",monospace;font-size:.65rem;letter-spacing:.13em;
+    text-transform:uppercase;color:var(--muted)}
+
+  h1{font-size:max(1.3rem,clamp(30px,5.5vw,46px));hyphens:auto;line-height:1.08;letter-spacing:-.03em;
+    font-weight:600;margin:clamp(38px,6vw,64px) 0 10px}
+  .app{font-family:"IBM Plex Mono",monospace;font-size:.7rem;letter-spacing:.13em;
+    text-transform:uppercase;color:var(--accent)}
+  .updated{color:var(--muted);font-size:.82rem;margin-top:14px;
+    padding-bottom:clamp(28px,4vw,44px);border-bottom:1px solid var(--line)}
+
+  h2{font-size:1.18rem;hyphens:auto;font-weight:600;letter-spacing:-.015em;
+    margin:clamp(34px,4.5vw,52px) 0 12px;scroll-margin-top:24px}
+  h3{font-size:1.06rem;font-weight:600;margin:26px 0 8px}
+  p{margin:0 0 14px;max-width:66ch}
+  ul,ol{margin:0 0 16px;padding-left:22px;max-width:66ch}
+  li{margin-bottom:7px}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--link-line)}
+  a:hover{border-bottom-color:var(--accent)}
+  strong{font-weight:600}
+
+  .box{background:var(--tint);border-left:2px solid var(--accent);
+    padding:18px 20px;margin:24px 0}
+  .box p:last-child{margin-bottom:0}
+
+  table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.88rem}
+  th,td{text-align:left;padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;font-size:.76rem;letter-spacing:.02em}
+
+  .foot{margin-top:clamp(48px,7vw,80px);padding-top:24px;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    font-size:.76rem;color:var(--muted)}
+  .foot a{color:var(--muted);border-bottom-color:var(--line)}
+  .foot nav{display:flex;gap:18px;flex-wrap:wrap}
+
+  @media print{body{background:#fff} .top,.foot nav{display:none}}
+
+  /* Segnaposto ancora da compilare: evidenziati, e una pagina che li contiene
+     non è pubblicabile (build.py lo segnala). */
+  .ph{background:#FFF1B8;color:#171715;padding:0 3px;border-radius:2px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="https://www.bottega01.com/">bottega<sup>01</sup></a>
+    <span class="doc">Privacy policy</span>
+  </header>
+
+  <p class="app" style="margin-top:clamp(38px,6vw,64px)">MyNotify+</p>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: <strong>6 December 2026</strong></p>
+
+  <h2>1. In short</h2>
+  <div class="box">
+    <p>MyNotify+ has no account and no server of its own. Your reminders, your settings and your journal (when you tapped «Done» or «Snooze») stay on your iPhone. The free version shows ads by Google; MyNotify+ Pro shows none. To check for updates, the App makes two small requests that carry nothing about you (section 4).</p>
+  </div>
+
+  <h2>2. What stays on your iPhone</h2>
+  <ul>
+    <li>Your reminders and their schedules, and your settings.</li>
+    <li>Your journal: for each answer, the reminder's title, the time it was due, the time you answered and whether you tapped «Done» or «Snooze». It is used only to show you the Journal, its percentages and your streak.</li>
+    <li>A summary for the widget (how many notifications are ready and until when), shared only with the MyNotify+ widget on the same iPhone.</li>
+  </ul>
+  <p>All of this is on your iPhone and in its backups. We can't see it: nothing of it is sent to us or to anyone else. Notifications are scheduled by your iPhone itself.</p>
+
+  <h2>3. Ads in the free version</h2>
+  <p>The free version shows ads by Google AdMob. In the European Economic Area, the United Kingdom and Switzerland, Google's consent form asks for your choices first; then iOS asks whether the App may track you. If you don't allow tracking, ads are not personalized. Google receives the data it needs to show and measure ads, such as your iPhone's IP address and model, and the advertising identifier only if you allowed tracking, under its own rules: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>. You can change your ad choices at any time in the App's Settings, under «Privacy options», or in iOS Settings › Privacy &amp; Security › Tracking.</p>
+  <p>With MyNotify+ Pro no ads are shown and no ad requests are made.</p>
+
+  <h2>4. Update check</h2>
+  <p>At most once a day, the App asks bottega01.com which is the oldest version still supported, and Apple's App Store which is the latest version of MyNotify+, sending the App's identifier and your App Store country. No reminder, no journal entry and nothing that identifies you is sent. Like any web request, these sites see your iPhone's IP address; we don't keep it.</p>
+
+  <h2>5. Purchases</h2>
+  <p>MyNotify+ Pro is a one-time purchase handled by Apple. The App only asks Apple whether your Apple Account owns it. We never see your name or your card.</p>
+
+  <h2>6. Pages you open</h2>
+  <p>These pages and bottega01.com open in a browser inside the App; «Rate the app» opens the App Store. Those sites receive the usual data of any web visit, under their own rules.</p>
+
+  <h2>7. Crash reports</h2>
+  <p>If you choose in iOS Settings to share analytics with app developers, Apple may send us crash reports. We use them only to fix problems.</p>
+
+  <h2>8. Your data, and how to delete it</h2>
+  <p>You can delete any reminder in the App. Deleting the App deletes everything it stored on your iPhone, journal included. We have no copy of your data, so there is nothing to ask us to delete. For the data Google receives for ads, see Google's rules linked in section 3. You can complain to your data protection authority, and write to us about anything.</p>
+
+  <h2>9. Changes</h2>
+  <p>If this policy changes, the date at the top is updated.</p>
+
+  <h2>10. Contact</h2>
+  <p>bottega01 — <a href="mailto:privacy@bottega01.com">privacy@bottega01.com</a></p>
+  <footer class="foot">
+    <span>© 2026 bottega01</span>
+    <nav>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="terms-of-service.html">Terms</a>
+      <a href="support.html">Support</a>
+      <a href="https://www.bottega01.com/">bottega01.com</a>
+    </nav>
+  </footer>
+
+</div>
+</body>
+</html>
